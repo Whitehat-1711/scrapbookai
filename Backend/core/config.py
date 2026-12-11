@@ -10,7 +10,7 @@ load_dotenv(dotenv_path=env_path)
 GROQ_API_KEY: str = os.getenv("GROQ_API_KEY", "")
 if not GROQ_API_KEY:
     raise ValueError("GROQ_API_KEY not set in environment variables. Please check .env file.")
-GROQ_MODEL: str = "llama-3.3-70b-versatile"
+GROQ_MODEL: str = "openai/gpt-oss-20b"
 GROQ_MAX_TOKENS: int = 8000
 GROQ_TEMPERATURE: float = 0.7
 GROQ_MAX_RETRIES: int = int(os.getenv("GROQ_MAX_RETRIES", "1"))
